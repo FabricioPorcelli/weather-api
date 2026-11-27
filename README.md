@@ -2,6 +2,8 @@
 
 API REST en Python que normaliza el clima actual, el pronóstico diario y horario, y el histórico de [Visual Crossing](https://www.visualcrossing.com/weather-api) en un contrato propio, con caché en Redis y rate limiting.
 
+[![CI](https://github.com/FabricioPorcelli/weather-api/actions/workflows/ci.yml/badge.svg)](https://github.com/FabricioPorcelli/weather-api/actions/workflows/ci.yml)
+
 **Proyecto en vivo:** [weather.fabricioporcelli.com.ar](https://weather.fabricioporcelli.com.ar/) · **Cómo está hosteado:** [portfolio.fabricioporcelli.com.ar/projects/homelab.html](https://portfolio.fabricioporcelli.com.ar/projects/homelab.html)
 
 El dashboard y el asistente consumen esta API. El proyecto completo corre self-hosted en un servidor propio.
